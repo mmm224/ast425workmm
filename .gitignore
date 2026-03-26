@@ -1,0 +1,8 @@
+*.pkl
+*.npz
+*.out
+*.pdf
+__pycache__/
+.ipynb_checkpoints/
+miniconda3/
+envs/
